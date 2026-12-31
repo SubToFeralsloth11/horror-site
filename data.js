@@ -25,7 +25,7 @@ const SITE = {
 			{ title: "Persons remaining: 0", text: "Harcourt House, 14 March 1979. You knock on every door, then you sign.", clip: "signing.mp4", poster: "signing.jpg", wide: true },
 			{ title: "Blood", text: "Every drop is simulated. It streaks by the angle it lands at, runs down walls and pools on the floor.", image: "blood.jpg" },
 		] },
-		{ id: "places", title: "Places", text: "The prologue and Chapter 1.", items: [
+		{ id: "places", title: "Places", text: "The prologue and Chapter 1, which can be played from start to finish.", items: [
 			{ title: "Martin's kitchen, 1996", text: "Four framed forms, and a pale patch where a fifth one hung.", image: "kitchen.jpg" },
 			{ title: "The wide halls", text: "", image: "wide-halls.jpg" },
 			{ title: "The narrows", text: "The ceiling comes down and the walls come in.", image: "narrows.jpg" },
