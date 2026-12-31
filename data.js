@@ -10,9 +10,15 @@ const SITE = {
 		] },
 		{ id: "deaths", title: "Being caught", text: "Seen through your own eyes. Turn the sound on.", items: [
 			{ title: "Killed by the Papered Man", text: "He gets hold of your head first.", clip: "papered-man-death.mp4", poster: "papered-man-death.jpg", wide: true },
+			{ title: "Killed at the door of Room 9", text: "One metre from safety. From a real playthrough.", clip: "killed-in-the-halls.mp4", poster: "killed-in-the-halls.jpg", wide: true },
 			{ title: "Gathered up by the Housekeeper", text: "In the first chapters she doesn't kill you. She puts you back where you started.", clip: "housekeeper.mp4", poster: "housekeeper.jpg", wide: true },
 		] },
 		{ id: "gameplay", title: "Gameplay", text: "You have no weapons. You knock on walls and listen to what knocks back.", items: [
+			{ title: "The wall lets you in", text: "Something knocks back. The kitchen wall goes soft, and you fall through it.", clip: "falling.mp4", poster: "falling.jpg", wide: true },
+			{ title: "First sight of him", text: "He shows himself. Then you run for Room 9.", clip: "first-sight.mp4", poster: "first-sight.jpg", wide: true },
+			{ title: "She comes round the corner", text: "You hear the humming and the keys first.", clip: "housekeeper-in-the-offices.mp4", poster: "housekeeper-in-the-offices.jpg" },
+			{ title: "Turning a valve", text: "Steam strips the wallpaper off a wall, and he can't cross a bare one.", clip: "valve.mp4", poster: "valve.jpg" },
+			{ title: "The room behind the false wall", text: "He papered it over from the inside.", clip: "hidden-room.mp4", poster: "hidden-room.jpg" },
 			{ title: "Blood", text: "Every drop is simulated. It streaks by the angle it lands at, runs down walls and pools on the floor.", image: "blood.jpg" },
 		] },
 		{ id: "places", title: "Places", text: "The prologue and Chapter 1.", items: [
