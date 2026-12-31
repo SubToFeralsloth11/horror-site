@@ -1,19 +1,28 @@
 // Everything on the page. A clip needs `clip` and `poster`; a picture needs `image`.
 const SITE = {
-	updated: "31 December 2026",
+	updated: "1 January 2027",
 	sections: [
-		{ id: "monsters", title: "Monsters", text: "Five are planned. Two exist so far. You can't hurt any of them.", items: [
+		{ id: "monsters", title: "Monsters", text: "Five are planned. Three exist so far. You can't hurt any of them.", items: [
+			{ title: "The Lifeguard", text: "New. He goes where the water goes, faster than you can run. He leaves you alone if you walk.", image: "lifeguard-pool.jpg", wide: true },
+			{ title: "Out of the water", text: "He can only drag himself a little way from the edge. That may be far enough.", image: "lifeguard-deck.jpg" },
+			{ title: "Colin Brandt, attendant", text: "Half his skin has turned to tile. The cap is still tied on neatly.", image: "lifeguard-face.jpg" },
 			{ title: "The Papered Man", text: "He lives inside the wallpaper and can only reach you from it. A wet stain goes wherever he goes.", image: "papered-man-hunting.jpg" },
 			{ title: "The Housekeeper", text: "2.4 metres tall, so she has to fold herself to get through a door.", image: "housekeeper-crawl.jpg" },
 			{ title: "His mouth", text: "The paper tears where he opens it.", image: "papered-man-mouth.jpg" },
 			{ title: "Her face", text: "A wet sheet, pulled tight over something. It sucks in when she breathes.", image: "housekeeper-face.jpg" },
 		] },
 		{ id: "deaths", title: "Being caught", text: "Seen through your own eyes. Turn the sound on.", items: [
+			{ title: "Saved by the Lifeguard", text: "The sign said no running. He thinks he is helping.", clip: "lifeguard-death.mp4", poster: "lifeguard-death.jpg", wide: true },
 			{ title: "Killed by the Papered Man", text: "He gets hold of your head first.", clip: "papered-man-death.mp4", poster: "papered-man-death.jpg", wide: true },
 			{ title: "Killed at the door of Room 9", text: "One metre from safety. From a real playthrough.", clip: "killed-in-the-halls.mp4", poster: "killed-in-the-halls.jpg", wide: true },
 			{ title: "Gathered up by the Housekeeper", text: "In the first chapters she doesn't kill you. She puts you back where you started.", clip: "housekeeper.mp4", poster: "housekeeper.jpg", wide: true },
 		] },
 		{ id: "gameplay", title: "Gameplay", text: "You have no weapons. You knock on walls and listen to what knocks back.", items: [
+			{ title: "Across the pool", text: "Chapter 2. The roof has come down on the only dry way round, so you swim.", clip: "pool-crossing.mp4", poster: "pool-crossing.jpg", wide: true },
+			{ title: "The viewing window", text: "People used to pay a penny to watch the diving.", clip: "window.mp4", poster: "window.jpg" },
+			{ title: "The sluices", text: "You choose which halls to flood. He follows the water, so lure him in and shut it behind him.", clip: "sluice.mp4", poster: "sluice.jpg" },
+			{ title: "Swimming out", text: "The changing room is the only way out, and it has to be full of water.", clip: "swim-out.mp4", poster: "swim-out.jpg", wide: true },
+			{ title: "\"Flooded\"", text: "Marlow Street Baths, 2 September 1981. He never opened the last door.", clip: "clearance-1981.mp4", poster: "clearance-1981.jpg", wide: true },
 			{ title: "Two knocks", text: "The opening, 1996. He has heard them in his walls every night for eleven years.", clip: "kitchen.mp4", poster: "kitchen-clip.jpg", wide: true },
 			{ title: "The wall lets you in", text: "Something knocks back. The kitchen wall goes soft, and you fall through it.", clip: "falling.mp4", poster: "falling.jpg", wide: true },
 			{ title: "First sight of him", text: "He shows himself. Then you run for Room 9.", clip: "first-sight.mp4", poster: "first-sight.jpg", wide: true },
@@ -25,7 +34,13 @@ const SITE = {
 			{ title: "Persons remaining: 0", text: "Harcourt House, 14 March 1979. You knock on every door, then you sign.", clip: "signing.mp4", poster: "signing.jpg", wide: true },
 			{ title: "Blood", text: "Every drop is simulated. It streaks by the angle it lands at, runs down walls and pools on the floor.", image: "blood.jpg" },
 		] },
-		{ id: "places", title: "Places", text: "The prologue and Chapter 1, which can be played from start to finish.", items: [
+		{ id: "places", title: "Places", text: "The prologue, Chapter 1 and Chapter 2, which can be played from start to finish.", items: [
+			{ title: "Marlow Street Baths, the pool", text: "Daylight through the glass bricks, with no day behind them.", image: "pool-hall.jpg" },
+			{ title: "The viewing corridor", text: "Below the water line.", image: "viewing-corridor.jpg" },
+			{ title: "The plunge hall", text: "", image: "plunge-hall.jpg" },
+			{ title: "The pump gallery", text: "Dry, with a window on whatever has come in.", image: "pump-gallery.jpg" },
+			{ title: "The attendant's room", text: "", image: "guard-room.jpg" },
+			{ title: "The ticket hall", text: "", image: "baths-foyer.jpg" },
 			{ title: "Martin's kitchen, 1996", text: "Four framed forms, and a pale patch where a fifth one hung.", image: "kitchen.jpg" },
 			{ title: "The wide halls", text: "", image: "wide-halls.jpg" },
 			{ title: "The narrows", text: "The ceiling comes down and the walls come in.", image: "narrows.jpg" },
@@ -36,6 +51,7 @@ const SITE = {
 			{ title: "The same building in 1979", text: "", image: "office-1979.jpg" },
 		] },
 		{ id: "models", title: "Models", text: "Built from scratch for this game.", items: [
+			{ title: "The Lifeguard", text: "The water has drawn him out until he is four metres long. A whistle has grown into his throat.", image: "lifeguard-model.jpg", tall: true },
 			{ title: "The Housekeeper", text: "Ribs made of folded sheets, and dozens of room keys.", image: "housekeeper-model.jpg", tall: true },
 			{ title: "Kitchen", text: "Louvre windows, a 1960s fridge, a laminex table.", image: "kitchen-corner.jpg" },
 		] },
