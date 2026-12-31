@@ -2,8 +2,11 @@
 const SITE = {
 	updated: "1 January 2027",
 	sections: [
-		{ id: "monsters", title: "Monsters", text: "Five are planned. Three exist so far. You can't hurt any of them.", items: [
-			{ title: "The Lifeguard", text: "New. He goes where the water goes, faster than you can run. He leaves you alone if you walk.", image: "lifeguard-pool.jpg", wide: true },
+		{ id: "monsters", title: "Monsters", text: "Five are planned. Four exist so far. You can't hurt any of them.", items: [
+			{ title: "Miss Hallow", text: "New. When the bell goes, sit down and keep still until she has called the roll.", image: "miss-hallow-corridor.jpg", wide: true },
+			{ title: "Where her face was", text: "A school loudspeaker. The skin is still pulled tight around it.", image: "miss-hallow-face.jpg" },
+			{ title: "\"Eyes to the front.\"", text: "It has teeth inside.", image: "miss-hallow-horn.jpg" },
+			{ title: "The Lifeguard", text: "He goes where the water goes, faster than you can run. He leaves you alone if you walk.", image: "lifeguard-pool.jpg", wide: true },
 			{ title: "Out of the water", text: "He can only drag himself a little way from the edge. That may be far enough.", image: "lifeguard-deck.jpg" },
 			{ title: "Colin Brandt, attendant", text: "Half his skin has turned to tile. The cap is still tied on neatly.", image: "lifeguard-face.jpg" },
 			{ title: "The Papered Man", text: "He lives inside the wallpaper and can only reach you from it. A wet stain goes wherever he goes.", image: "papered-man-hunting.jpg" },
@@ -12,12 +15,15 @@ const SITE = {
 			{ title: "Her face", text: "A wet sheet, pulled tight over something. It sucks in when she breathes.", image: "housekeeper-face.jpg" },
 		] },
 		{ id: "deaths", title: "Being caught", text: "Seen through your own eyes. Turn the sound on.", items: [
+			{ title: "Out of your seat", text: "Chapter 3. You were standing when she called the roll.", clip: "ch3-called-out.mp4", poster: "ch3-called-out.jpg", wide: true },
 			{ title: "Saved by the Lifeguard", text: "The sign said no running. He thinks he is helping.", clip: "lifeguard-death.mp4", poster: "lifeguard-death.jpg", wide: true },
 			{ title: "Killed by the Papered Man", text: "He gets hold of your head first.", clip: "papered-man-death.mp4", poster: "papered-man-death.jpg", wide: true },
 			{ title: "Killed at the door of Room 9", text: "One metre from safety. From a real playthrough.", clip: "killed-in-the-halls.mp4", poster: "killed-in-the-halls.jpg", wide: true },
 			{ title: "Gathered up by the Housekeeper", text: "In the first chapters she doesn't kill you. She puts you back where you started.", clip: "housekeeper.mp4", poster: "housekeeper.jpg", wide: true },
 		] },
 		{ id: "gameplay", title: "Gameplay", text: "You have no weapons. You knock on walls and listen to what knocks back.", items: [
+			{ title: "The first bell", text: "Chapter 3. It rings, you sit, and she comes down the verandah to look at you.", clip: "ch3-first-bell.mp4", poster: "ch3-first-bell.jpg", wide: true },
+			{ title: "Don't look down", text: "A name has chalked itself on the board. You answer for it from the right desk.", clip: "ch3-horn.mp4", poster: "ch3-horn.jpg", wide: true },
 			{ title: "Across the pool", text: "Chapter 2. The roof has come down on the only dry way round, so you swim.", clip: "pool-crossing.mp4", poster: "pool-crossing.jpg", wide: true },
 			{ title: "The viewing window", text: "People used to pay a penny to watch the diving.", clip: "window.mp4", poster: "window.jpg" },
 			{ title: "The sluices", text: "You choose which halls to flood. He follows the water, so lure him in and shut it behind him.", clip: "sluice.mp4", poster: "sluice.jpg" },
@@ -34,7 +40,15 @@ const SITE = {
 			{ title: "Persons remaining: 0", text: "Harcourt House, 14 March 1979. You knock on every door, then you sign.", clip: "signing.mp4", poster: "signing.jpg", wide: true },
 			{ title: "Blood", text: "Every drop is simulated. It streaks by the angle it lands at, runs down walls and pools on the floor.", image: "blood.jpg" },
 		] },
-		{ id: "places", title: "Places", text: "The prologue, Chapter 1 and Chapter 2, which can be played from start to finish.", items: [
+		{ id: "places", title: "Places", text: "The prologue and Chapters 1 to 3, which can be played from start to finish.", items: [
+			{ title: "Fernleigh State School, the verandah", text: "It is always about four in the afternoon.", image: "school-verandah.jpg", wide: true },
+			{ title: "Room 4", text: "Twelve desks. Six pupils were never marked present.", image: "school-room-4.jpg" },
+			{ title: "The infants' room", text: "Their drawings are still up. They show where everyone sat.", image: "school-room-2.jpg" },
+			{ title: "The blackboard", text: "Nobody holds the chalk.", image: "school-blackboard.jpg" },
+			{ title: "The staffroom", text: "", image: "school-staffroom.jpg" },
+			{ title: "The long corridor", text: "", image: "school-corridor.jpg" },
+			{ title: "The assembly hall", text: "", image: "school-hall.jpg" },
+			{ title: "The boiler house", text: "Martin never checked it.", image: "school-boiler-house.jpg" },
 			{ title: "Marlow Street Baths, the pool", text: "Daylight through the glass bricks, with no day behind them.", image: "pool-hall.jpg" },
 			{ title: "The viewing corridor", text: "Below the water line.", image: "viewing-corridor.jpg" },
 			{ title: "The plunge hall", text: "", image: "plunge-hall.jpg" },
@@ -51,6 +65,7 @@ const SITE = {
 			{ title: "The same building in 1979", text: "", image: "office-1979.jpg" },
 		] },
 		{ id: "models", title: "Models", text: "Built from scratch for this game.", items: [
+			{ title: "Miss Hallow", text: "2.6 metres tall, buttoned up and pinned back. Her fingers have twice as many joints as yours.", image: "miss-hallow-model.jpg", tall: true },
 			{ title: "The Lifeguard", text: "The water has drawn him out until he is four metres long. A whistle has grown into his throat.", image: "lifeguard-model.jpg", tall: true },
 			{ title: "The Housekeeper", text: "Ribs made of folded sheets, and dozens of room keys.", image: "housekeeper-model.jpg", tall: true },
 			{ title: "Kitchen", text: "Louvre windows, a 1960s fridge, a laminex table.", image: "kitchen-corner.jpg" },
