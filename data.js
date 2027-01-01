@@ -3,7 +3,9 @@ const SITE = {
 	updated: "1 January 2027",
 	sections: [
 		{ id: "monsters", title: "Monsters", text: "All five now exist. You can't hurt any of them.", items: [
-			{ title: "The Escalator Man", text: "New. He lives under the floor and reaches up through anything with holes in it. Solid floor is safe.", image: "escalator-man-face.jpg", wide: true },
+			{ title: "The Housekeeper, at home", text: "New. For four chapters she only carried you back outside. At the motel she stops being kind about it.", image: "housekeeper-sheets.jpg", wide: true },
+			{ title: "Outside Room 9", text: "She always goes back to the same door.", image: "housekeeper-motel.jpg" },
+			{ title: "The Escalator Man", text: "He lives under the floor and reaches up through anything with holes in it. Solid floor is safe.", image: "escalator-man-face.jpg", wide: true },
 			{ title: "Ray Dunmore, escalator mechanic", text: "Six metres long and as flat as the steps. You can still read his name.", image: "escalator-man-steps.jpg" },
 			{ title: "Look at your feet", text: "", image: "escalator-man-feet.jpg" },
 			{ title: "Miss Hallow", text: "When the bell goes, sit down and keep still until she has called the roll.", image: "miss-hallow-corridor.jpg", wide: true },
@@ -18,6 +20,7 @@ const SITE = {
 			{ title: "Her face", text: "A wet sheet, pulled tight over something. It sucks in when she breathes.", image: "housekeeper-face.jpg" },
 		] },
 		{ id: "deaths", title: "Being caught", text: "Seen through your own eyes. Turn the sound on.", items: [
+			{ title: "Put away", text: "Chapter 5. She folds things. It is what she does.", clip: "ch5-killed.mp4", poster: "ch5-killed.jpg", wide: true },
 			{ title: "Escalator 3", text: "Chapter 4. It started by itself, with him inside it. From a real playthrough.", clip: "ch4-escalator.mp4", poster: "ch4-escalator.jpg", wide: true },
 			{ title: "Standing on the grate", text: "He had hold of both ankles before you looked down.", clip: "ch4-grate.mp4", poster: "ch4-grate.jpg", wide: true },
 			{ title: "Out of your seat", text: "Chapter 3. You were standing when she called the roll.", clip: "ch3-called-out.mp4", poster: "ch3-called-out.jpg", wide: true },
@@ -27,7 +30,9 @@ const SITE = {
 			{ title: "Gathered up by the Housekeeper", text: "In the first chapters she doesn't kill you. She puts you back where you started.", clip: "housekeeper.mp4", poster: "housekeeper.jpg", wide: true },
 		] },
 		{ id: "gameplay", title: "Gameplay", text: "You have no weapons. You knock on walls and listen to what knocks back.", items: [
-			{ title: "He doesn't follow you any more", text: "New. He keeps still while you look at him. Look too long and he is somewhere else. Only the starting places were set: he chose the doorway himself.", clip: "papered-man-stalking.mp4", poster: "papered-man-stalking.jpg", wide: true },
+			{ title: "The Sunray Motor Inn", text: "Chapter 5. Ten doors, one DO NOT DISTURB sign, and somebody standing outside Room 9.", clip: "ch5-vacancy.mp4", poster: "ch5-vacancy.jpg", wide: true },
+			{ title: "The linen room", text: "You came for a key. One of the piles of sheets has been listening.", clip: "ch5-sheets.mp4", poster: "ch5-sheets.jpg", wide: true },
+			{ title: "He doesn't follow you any more", text: "He keeps still while you look at him. Look too long and he is somewhere else. Only the starting places were set: he chose the doorway himself.", clip: "papered-man-stalking.mp4", poster: "papered-man-stalking.jpg", wide: true },
 			{ title: "Parkway Plaza", text: "Chapter 4. Christmas is still up. Keep to the solid floor and get the escalators going the right way.", clip: "ch4-court.mp4", poster: "ch4-court.jpg", wide: true },
 			{ title: "The late session", text: "Somebody is on the screen. Somebody else never left their seat.", clip: "ch4-cinema.mp4", poster: "ch4-cinema.jpg", wide: true },
 			{ title: "Vacancy", text: "The roof car park. The last building is across the road, with its sign on.", clip: "ch4-roof.mp4", poster: "ch4-roof.jpg", wide: true },
@@ -50,7 +55,13 @@ const SITE = {
 			{ title: "Persons remaining: 0", text: "Harcourt House, 14 March 1979. You knock on every door, then you sign.", clip: "signing.mp4", poster: "signing.jpg", wide: true },
 			{ title: "Blood", text: "Every drop is simulated. It streaks by the angle it lands at, runs down walls and pools on the floor.", image: "blood.jpg" },
 		] },
-		{ id: "places", title: "Places", text: "The prologue and Chapters 1 to 4, which can be played from start to finish.", items: [
+		{ id: "places", title: "Places", text: "The prologue and all five chapters. The game can now be played from start to finish, but the endings aren't shown here.", items: [
+			{ title: "The Sunray Motor Inn", text: "The last building he signed for.", image: "motel-court.jpg", wide: true },
+			{ title: "The pool", text: "Nothing in it but what fell in.", image: "motel-pool.jpg" },
+			{ title: "The walkway", text: "", image: "motel-walkway.jpg" },
+			{ title: "Room 3", text: "The television is on.", image: "motel-room-3.jpg" },
+			{ title: "Room 7", text: "Everything from all the other rooms, folded.", image: "motel-room-7.jpg" },
+			{ title: "The linen room", text: "Hers.", image: "motel-linen.jpg" },
 			{ title: "Parkway Plaza, the court", text: "Three floors, four escalators, and a grate along every wall.", image: "plaza-over-court.jpg", wide: true },
 			{ title: "The ground floor", text: "", image: "plaza-court.jpg" },
 			{ title: "Escalator 3", text: "The only way up to the second floor.", image: "plaza-escalator.jpg" },
