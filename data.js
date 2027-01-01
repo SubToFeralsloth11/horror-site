@@ -2,8 +2,11 @@
 const SITE = {
 	updated: "1 January 2027",
 	sections: [
-		{ id: "monsters", title: "Monsters", text: "Five are planned. Four exist so far. You can't hurt any of them.", items: [
-			{ title: "Miss Hallow", text: "New. When the bell goes, sit down and keep still until she has called the roll.", image: "miss-hallow-corridor.jpg", wide: true },
+		{ id: "monsters", title: "Monsters", text: "All five now exist. You can't hurt any of them.", items: [
+			{ title: "The Escalator Man", text: "New. He lives under the floor and reaches up through anything with holes in it. Solid floor is safe.", image: "escalator-man-face.jpg", wide: true },
+			{ title: "Ray Dunmore, escalator mechanic", text: "Six metres long and as flat as the steps. You can still read his name.", image: "escalator-man-steps.jpg" },
+			{ title: "Look at your feet", text: "", image: "escalator-man-feet.jpg" },
+			{ title: "Miss Hallow", text: "When the bell goes, sit down and keep still until she has called the roll.", image: "miss-hallow-corridor.jpg", wide: true },
 			{ title: "Where her face was", text: "A school loudspeaker. The skin is still pulled tight around it.", image: "miss-hallow-face.jpg" },
 			{ title: "\"Eyes to the front.\"", text: "It has teeth inside.", image: "miss-hallow-horn.jpg" },
 			{ title: "The Lifeguard", text: "He goes where the water goes, faster than you can run. He leaves you alone if you walk.", image: "lifeguard-pool.jpg", wide: true },
@@ -15,6 +18,8 @@ const SITE = {
 			{ title: "Her face", text: "A wet sheet, pulled tight over something. It sucks in when she breathes.", image: "housekeeper-face.jpg" },
 		] },
 		{ id: "deaths", title: "Being caught", text: "Seen through your own eyes. Turn the sound on.", items: [
+			{ title: "Escalator 3", text: "Chapter 4. It started by itself, with him inside it. From a real playthrough.", clip: "ch4-escalator.mp4", poster: "ch4-escalator.jpg", wide: true },
+			{ title: "Standing on the grate", text: "He had hold of both ankles before you looked down.", clip: "ch4-grate.mp4", poster: "ch4-grate.jpg", wide: true },
 			{ title: "Out of your seat", text: "Chapter 3. You were standing when she called the roll.", clip: "ch3-called-out.mp4", poster: "ch3-called-out.jpg", wide: true },
 			{ title: "Saved by the Lifeguard", text: "The sign said no running. He thinks he is helping.", clip: "lifeguard-death.mp4", poster: "lifeguard-death.jpg", wide: true },
 			{ title: "Killed by the Papered Man", text: "He gets hold of your head first.", clip: "papered-man-death.mp4", poster: "papered-man-death.jpg", wide: true },
@@ -22,6 +27,10 @@ const SITE = {
 			{ title: "Gathered up by the Housekeeper", text: "In the first chapters she doesn't kill you. She puts you back where you started.", clip: "housekeeper.mp4", poster: "housekeeper.jpg", wide: true },
 		] },
 		{ id: "gameplay", title: "Gameplay", text: "You have no weapons. You knock on walls and listen to what knocks back.", items: [
+			{ title: "Parkway Plaza", text: "Chapter 4. Christmas is still up. Keep to the solid floor and get the escalators going the right way.", clip: "ch4-court.mp4", poster: "ch4-court.jpg", wide: true },
+			{ title: "The late session", text: "Somebody is on the screen. Somebody else never left their seat.", clip: "ch4-cinema.mp4", poster: "ch4-cinema.jpg", wide: true },
+			{ title: "Vacancy", text: "The roof car park. The last building is across the road, with its sign on.", clip: "ch4-roof.mp4", poster: "ch4-roof.jpg", wide: true },
+			{ title: "\"Below the ground floor: not checked\"", text: "Parkway Plaza, 24 December 1984. He signed it anyway.", clip: "clearance-1984.mp4", poster: "clearance-1984.jpg", wide: true },
 			{ title: "The first bell", text: "Chapter 3. It rings, you sit, and she comes down the verandah to look at you.", clip: "ch3-first-bell.mp4", poster: "ch3-first-bell.jpg", wide: true },
 			{ title: "Don't look down", text: "A name has chalked itself on the board. You answer for it from the right desk.", clip: "ch3-horn.mp4", poster: "ch3-horn.jpg", wide: true },
 			{ title: "Across the pool", text: "Chapter 2. The roof has come down on the only dry way round, so you swim.", clip: "pool-crossing.mp4", poster: "pool-crossing.jpg", wide: true },
@@ -40,7 +49,15 @@ const SITE = {
 			{ title: "Persons remaining: 0", text: "Harcourt House, 14 March 1979. You knock on every door, then you sign.", clip: "signing.mp4", poster: "signing.jpg", wide: true },
 			{ title: "Blood", text: "Every drop is simulated. It streaks by the angle it lands at, runs down walls and pools on the floor.", image: "blood.jpg" },
 		] },
-		{ id: "places", title: "Places", text: "The prologue and Chapters 1 to 3, which can be played from start to finish.", items: [
+		{ id: "places", title: "Places", text: "The prologue and Chapters 1 to 4, which can be played from start to finish.", items: [
+			{ title: "Parkway Plaza, the court", text: "Three floors, four escalators, and a grate along every wall.", image: "plaza-over-court.jpg", wide: true },
+			{ title: "The ground floor", text: "", image: "plaza-court.jpg" },
+			{ title: "Escalator 3", text: "The only way up to the second floor.", image: "plaza-escalator.jpg" },
+			{ title: "The arcade", text: "", image: "plaza-arcade.jpg" },
+			{ title: "The cinema", text: "", image: "plaza-cinema.jpg" },
+			{ title: "The milk bar", text: "", image: "plaza-milk-bar.jpg" },
+			{ title: "The gallery", text: "", image: "plaza-gallery.jpg" },
+			{ title: "The roof", text: "You can see the last building from here.", image: "plaza-roof.jpg" },
 			{ title: "Fernleigh State School, the verandah", text: "It is always about four in the afternoon.", image: "school-verandah.jpg", wide: true },
 			{ title: "Room 4", text: "Twelve desks. Six pupils were never marked present.", image: "school-room-4.jpg" },
 			{ title: "The infants' room", text: "Their drawings are still up. They show where everyone sat.", image: "school-room-2.jpg" },
@@ -65,6 +82,7 @@ const SITE = {
 			{ title: "The same building in 1979", text: "", image: "office-1979.jpg" },
 		] },
 		{ id: "models", title: "Models", text: "Built from scratch for this game.", items: [
+			{ title: "The Escalator Man", text: "A mechanic who was working under the steps. His shirt has melted into the rubber.", image: "escalator-man-model.jpg", tall: true },
 			{ title: "Miss Hallow", text: "2.6 metres tall, buttoned up and pinned back. Her fingers have twice as many joints as yours.", image: "miss-hallow-model.jpg", tall: true },
 			{ title: "The Lifeguard", text: "The water has drawn him out until he is four metres long. A whistle has grown into his throat.", image: "lifeguard-model.jpg", tall: true },
 			{ title: "The Housekeeper", text: "Ribs made of folded sheets, and dozens of room keys.", image: "housekeeper-model.jpg", tall: true },
