@@ -12,7 +12,7 @@ const SITE = {
 			{ title: "The Lifeguard", text: "He goes where the water goes, faster than you can run. He leaves you alone if you walk.", image: "lifeguard-pool.jpg", wide: true },
 			{ title: "Out of the water", text: "He can only drag himself a little way from the edge. That may be far enough.", image: "lifeguard-deck.jpg" },
 			{ title: "Colin Brandt, attendant", text: "Half his skin has turned to tile. The cap is still tied on neatly.", image: "lifeguard-face.jpg" },
-			{ title: "The Papered Man", text: "He lives inside the wallpaper and can only reach you from it. A wet stain goes wherever he goes.", image: "papered-man-hunting.jpg" },
+			{ title: "The Papered Man", text: "He lives inside the wallpaper and can only reach you from it. He waits where you are going. Watch for the stain.", image: "papered-man-hunting.jpg" },
 			{ title: "The Housekeeper", text: "2.4 metres tall, so she has to fold herself to get through a door.", image: "housekeeper-crawl.jpg" },
 			{ title: "His mouth", text: "The paper tears where he opens it.", image: "papered-man-mouth.jpg" },
 			{ title: "Her face", text: "A wet sheet, pulled tight over something. It sucks in when she breathes.", image: "housekeeper-face.jpg" },
@@ -27,6 +27,7 @@ const SITE = {
 			{ title: "Gathered up by the Housekeeper", text: "In the first chapters she doesn't kill you. She puts you back where you started.", clip: "housekeeper.mp4", poster: "housekeeper.jpg", wide: true },
 		] },
 		{ id: "gameplay", title: "Gameplay", text: "You have no weapons. You knock on walls and listen to what knocks back.", items: [
+			{ title: "He doesn't follow you any more", text: "New. He keeps still while you look at him. Look too long and he is somewhere else. Only the starting places were set: he chose the doorway himself.", clip: "papered-man-stalking.mp4", poster: "papered-man-stalking.jpg", wide: true },
 			{ title: "Parkway Plaza", text: "Chapter 4. Christmas is still up. Keep to the solid floor and get the escalators going the right way.", clip: "ch4-court.mp4", poster: "ch4-court.jpg", wide: true },
 			{ title: "The late session", text: "Somebody is on the screen. Somebody else never left their seat.", clip: "ch4-cinema.mp4", poster: "ch4-cinema.jpg", wide: true },
 			{ title: "Vacancy", text: "The roof car park. The last building is across the road, with its sign on.", clip: "ch4-roof.mp4", poster: "ch4-roof.jpg", wide: true },
